@@ -1,0 +1,108 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="0B0543AE-22F9-FE9C-016B-7166C91D605F" name="TICKET_SOPORTE">
+<createdBy>Asus PX507ZC4</createdBy>
+<createdTime>2025-09-06 20:20:28 UTC</createdTime>
+<ownerDesignName>proyecto</ownerDesignName>
+<engineerTo>
+<item key="891FED54-5E07-9A6D-3A71-AEE763DA9B7A" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_ticket" id="D432DA3C-3215-9FEB-F16F-37348ECE22D6">
+<createdBy>Asus PX507ZC4</createdBy>
+<createdTime>2025-09-06 20:20:58 UTC</createdTime>
+<ownerDesignName>proyecto</ownerDesignName>
+<engineerTo>
+<item key="891FED54-5E07-9A6D-3A71-AEE763DA9B7A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_creacion" id="5CA0385B-4DD8-FD59-12EA-01799BFD980F">
+<createdBy>Asus PX507ZC4</createdBy>
+<createdTime>2025-09-06 20:21:15 UTC</createdTime>
+<ownerDesignName>proyecto</ownerDesignName>
+<engineerTo>
+<item key="891FED54-5E07-9A6D-3A71-AEE763DA9B7A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="descripcion" id="F56CAA5D-98B6-FDC1-A86C-0067A154AE26">
+<createdBy>Asus PX507ZC4</createdBy>
+<createdTime>2025-09-06 20:21:35 UTC</createdTime>
+<ownerDesignName>proyecto</ownerDesignName>
+<engineerTo>
+<item key="891FED54-5E07-9A6D-3A71-AEE763DA9B7A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="prioridad" id="C9969CD4-CBB4-274F-867E-5A71EE97BFB1">
+<createdBy>Asus PX507ZC4</createdBy>
+<createdTime>2025-09-06 20:21:47 UTC</createdTime>
+<ownerDesignName>proyecto</ownerDesignName>
+<engineerTo>
+<item key="891FED54-5E07-9A6D-3A71-AEE763DA9B7A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="estado" id="6228A935-8873-FAF9-7960-45FF6887E851">
+<createdBy>Asus PX507ZC4</createdBy>
+<createdTime>2025-09-06 20:22:00 UTC</createdTime>
+<ownerDesignName>proyecto</ownerDesignName>
+<engineerTo>
+<item key="891FED54-5E07-9A6D-3A71-AEE763DA9B7A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_impresora" id="B3F824F7-4059-5D4F-9C49-FBAEAC5D3302">
+<createdBy>Asus PX507ZC4</createdBy>
+<createdTime>2025-09-06 20:36:03 UTC</createdTime>
+<generatorID>754E74D5-B444-5716-210D-9943443A086B</generatorID>
+<ownerDesignName>proyecto</ownerDesignName>
+<engineerTo>
+<item key="891FED54-5E07-9A6D-3A71-AEE763DA9B7A" value="true"/>
+</engineerTo>
+<referedAttribute>1B171CC0-3620-13B7-6D11-23E9CE3EC2D2</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="F09C3896-D858-1780-3F3A-8C419778249F" name="TICKET_SOPORTE PK">
+<createdBy>Asus PX507ZC4</createdBy>
+<createdTime>2025-09-06 20:21:14 UTC</createdTime>
+<ownerDesignName>proyecto</ownerDesignName>
+<engineerTo>
+<item key="891FED54-5E07-9A6D-3A71-AEE763DA9B7A" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>D432DA3C-3215-9FEB-F16F-37348ECE22D6</attributeRef>
+<attributeRef>B3F824F7-4059-5D4F-9C49-FBAEAC5D3302</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
