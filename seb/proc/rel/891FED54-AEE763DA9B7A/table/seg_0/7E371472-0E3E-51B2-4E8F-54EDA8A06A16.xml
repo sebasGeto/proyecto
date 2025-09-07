@@ -1,0 +1,96 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="7E371472-0E3E-51B2-4E8F-54EDA8A06A16" name="MANTEMINIENTO">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>B1D56AD2-102A-E7BB-486F-9335A8088139</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_mantenimiento" id="D86C2562-CE31-4923-442D-1A14ACFAF27C">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>3DF0E29E-D251-7467-4F45-05FC3122D940</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha" id="DBCD684F-55EB-5A9A-2E65-4ADA70B3400F">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>F9C63D96-1A4E-4F73-49B8-8697C2BD8755</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tipo" id="ADFBD7C4-9300-F747-0DDE-D0175B238E0B">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>0B6D11E6-F7A2-FF61-1BF8-134F2BF8A130</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="observaciones" id="212DB4BF-E8E0-29AD-94E8-F5E21A2D86DA">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>E00A5002-88E1-4544-5BE9-56BB38D64DED</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="IMPRESORA_id_impresora" id="715B7607-75EE-6CEF-37D4-443AE25AB980">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>4D70D32A-F635-E622-88C3-5C439AD04E54</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="EE42C0AA-FCBC-1656-BAA1-03E3E14A6E10" referredColumn="39B79A1F-0789-07CD-57B0-9C09E73C3DFD"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="829D4A2A-1418-1D62-1B42-536EC8B5C2BB" name="MANTEMINIENTO_PK">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>E5039294-CFE1-3111-9A47-8631273E90A4</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="715B7607-75EE-6CEF-37D4-443AE25AB980"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="057A7550-0C79-B56C-7042-F52EEF54C0B0" name="MANTEMINIENTO_IMPRESORA_FK">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>A83127D1-E5BA-0FC8-59C0-920D672AB959</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="715B7607-75EE-6CEF-37D4-443AE25AB980"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

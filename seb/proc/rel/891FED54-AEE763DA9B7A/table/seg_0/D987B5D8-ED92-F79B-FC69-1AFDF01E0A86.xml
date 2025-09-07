@@ -1,0 +1,84 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="D987B5D8-ED92-F79B-FC69-1AFDF01E0A86" name="TECNICO">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>18E8F4CC-233E-34C3-E31A-B6E0BE4A6AA6</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_usuario" id="D5221540-B408-50B4-5D35-ABB58079BDCE">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>59AE57D1-3C59-2362-BAE8-4BB6ACA5F71D</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="02DAE752-F0EA-4296-CCB3-AB33D828DF32" referredColumn="6C866937-66DF-E22E-6B83-E1F81DC73AD5"/>
+</associations>
+</Column>
+<Column name="id_tecnico" id="86AC6225-7F2E-92CC-14F0-2EA468EC690C">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>BF1865C6-99D7-44CF-814F-37C41B586BFD</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="region" id="AA88327B-2C51-C146-1531-A58D9B2F08C9">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>5356EC8A-F4A3-355F-246D-7DD32D051908</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="2C07A64D-A1E4-81BC-5BBA-EC9C98916AB2" name="TECNICO_PK">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>DED888A9-0475-7153-4A8A-C20E18CB3370</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D5221540-B408-50B4-5D35-ABB58079BDCE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D51E7C62-372D-FE18-5F51-F42D954935B7" name="TECNICO_PKv1">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>DF8BA2BA-1CA7-9854-68B1-8BD4AD495D9B</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="86AC6225-7F2E-92CC-14F0-2EA468EC690C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5DAFBC1A-9C10-BA9A-1BDB-1117E455399B" name="TECNICO_USUARIO_FK">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>23541318-1003-F367-440D-FC66989E2F5F</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D5221540-B408-50B4-5D35-ABB58079BDCE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

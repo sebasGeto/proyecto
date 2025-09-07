@@ -1,0 +1,85 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="6907FC58-8BD8-ECBF-A498-83D717905619" name="INVENTARIO">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>4EE70108-E3CA-E4B3-6C90-3240E1470A1B</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_inventario" id="F6E891F9-DF05-6AE1-760E-B7B62AA69BCF">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>0F9D21D2-E42F-E030-EEF1-02D9451C0C8D</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cantidad_actual" id="81791E64-BD84-11AA-E630-404DF60AB3B4">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>CACE8FEF-156D-B5B2-E82B-67B8A96E9328</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="USUARIO_id_usuario" id="A5CBE605-B5C7-5A25-7132-A43F9B7BBB6A">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>ED36E4F4-0B9C-4DE7-2E72-DB409F772649</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="2D16E887-F13A-1BAC-7F5E-FA1CF753BDBC" referredColumn="6C866937-66DF-E22E-6B83-E1F81DC73AD5"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="40AC4F10-F3C2-EC81-2AC1-90ABE9DD4AC4" name="INVENTARIO_PK">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>8E6923A3-439E-ABDC-2A85-0F970A1983FF</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F6E891F9-DF05-6AE1-760E-B7B62AA69BCF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="BF70423E-32DA-5B0A-5410-C14250A97D02" name="INVENTARIO__IDX">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<ownerDesignName>proc</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>8DEA760E-198E-D53F-980B-0DBF6616A843</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="A5CBE605-B5C7-5A25-7132-A43F9B7BBB6A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="BC1AE3C7-D95A-6876-045B-0A356420E7E8" name="INVENTARIO_USUARIO_FK">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>8DEA760E-198E-D53F-980B-0DBF6616A843</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A5CBE605-B5C7-5A25-7132-A43F9B7BBB6A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

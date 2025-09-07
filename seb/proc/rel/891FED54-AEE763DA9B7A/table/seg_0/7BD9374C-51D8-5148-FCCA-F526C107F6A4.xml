@@ -1,0 +1,125 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="7BD9374C-51D8-5148-FCCA-F526C107F6A4" name="CLIENTE">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>EDFC69D6-1C53-A9E1-F5CB-A6D0F6BAD0C6</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_usuario" id="BC9A95DE-4B1C-3B79-4841-8062B05020D1">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>59AE57D1-3C59-2362-BAE8-4BB6ACA5F71D</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="3B5AFFFA-B512-FC1E-5132-E68DE8109B4A" referredColumn="6C866937-66DF-E22E-6B83-E1F81DC73AD5"/>
+</associations>
+</Column>
+<Column name="id_cliente" id="E262C045-B0E0-F823-155F-23F6DB6CAE7A">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>F8A76707-50BA-0DF3-73F2-CCEAED687B94</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nit" id="1FED7FEC-ADB8-35A7-82FD-7BF4FAC90F19">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>ADAF3D33-5D21-B620-8072-82BDAD29D2D3</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_empresa" id="6FFE2E4A-E5D0-19BC-4EE0-902C52A248F8">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>234B7BE1-9DF7-5E31-CF1E-6FA343DAF470</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="direccion" id="26BC3FB1-F198-CAEA-4590-BD4774133729">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>527B81B5-BD94-2621-8261-450F78D5F68D</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="telefono" id="D61D0E4E-C230-AC2A-713F-95DC877DB889">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>56296761-74CD-5DA2-D09A-984AAEE9041C</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="contacto_principal" id="353AA291-4CA4-BF4E-A611-711EA59C2FD0">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>7C1D8748-BFE5-498D-DD4E-AFEBAED61F6F</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="BF5450BA-0BE1-638A-AD2D-F06AF5DCF3BB" name="CLIENTE_PK">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>DED888A9-0475-7153-4A8A-C20E18CB3370</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BC9A95DE-4B1C-3B79-4841-8062B05020D1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3F0138C6-4FE6-432A-C2AA-24F1C504FFAC" name="CLIENTE_PKv1">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>21D9D7C9-666D-7308-3533-8C97A70EA686</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+</ind_PK_UK>
+<ind_PK_UK id="EFFEC040-9892-999B-6043-A59962A6CE31" name="CLIENTE_USUARIO_FK">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>CB5F9168-959F-C8EC-B435-6FB60E43CD0B</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BC9A95DE-4B1C-3B79-4841-8062B05020D1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

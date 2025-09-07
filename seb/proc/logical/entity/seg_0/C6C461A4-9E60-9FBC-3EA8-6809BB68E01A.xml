@@ -1,0 +1,81 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="C6C461A4-9E60-9FBC-3EA8-6809BB68E01A" name="FACTURA">
+<createdBy>Asus PX507ZC4</createdBy>
+<createdTime>2025-09-06 20:24:05 UTC</createdTime>
+<ownerDesignName>proc</ownerDesignName>
+<engineerTo>
+<item key="891FED54-5E07-9A6D-3A71-AEE763DA9B7A" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_factura" id="6B4576B7-8942-7DB6-CFEA-BCEC088A0BE4">
+<createdBy>Asus PX507ZC4</createdBy>
+<createdTime>2025-09-06 20:24:15 UTC</createdTime>
+<ownerDesignName>proc</ownerDesignName>
+<engineerTo>
+<item key="891FED54-5E07-9A6D-3A71-AEE763DA9B7A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_emision" id="6F2D14A1-B6E4-33A1-975A-E8BACE4E14D7">
+<createdBy>Asus PX507ZC4</createdBy>
+<createdTime>2025-09-06 20:24:33 UTC</createdTime>
+<ownerDesignName>proc</ownerDesignName>
+<engineerTo>
+<item key="891FED54-5E07-9A6D-3A71-AEE763DA9B7A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="monto_total" id="626E261D-9A18-3820-0591-554278C7C4FC">
+<createdBy>Asus PX507ZC4</createdBy>
+<createdTime>2025-09-06 20:25:06 UTC</createdTime>
+<ownerDesignName>proc</ownerDesignName>
+<engineerTo>
+<item key="891FED54-5E07-9A6D-3A71-AEE763DA9B7A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT020</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="estado_pago" id="B5BC35E6-1D29-4275-968F-A36CC5527E0B">
+<createdBy>Asus PX507ZC4</createdBy>
+<createdTime>2025-09-06 20:25:19 UTC</createdTime>
+<ownerDesignName>proc</ownerDesignName>
+<engineerTo>
+<item key="891FED54-5E07-9A6D-3A71-AEE763DA9B7A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="CCAB1998-84B8-5E6A-169C-B05A3C1A4F1E" name="FACTURA PK">
+<createdBy>Asus PX507ZC4</createdBy>
+<createdTime>2025-09-06 20:24:32 UTC</createdTime>
+<ownerDesignName>proc</ownerDesignName>
+<engineerTo>
+<item key="891FED54-5E07-9A6D-3A71-AEE763DA9B7A" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>6B4576B7-8942-7DB6-CFEA-BCEC088A0BE4</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

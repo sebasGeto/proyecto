@@ -1,0 +1,75 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="03081898-569A-3311-89E0-D9982A5ECA53" name="Relation_10">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<ownerDesignName>proc</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="IMPRESORA_id_impresora" id="8993C570-DEB3-91EF-2672-0598C6D73DF5">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<ownerDesignName>proc</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="13D65293-A0FA-C4AB-D2C3-2E1B66641AB5" referredColumn="39B79A1F-0789-07CD-57B0-9C09E73C3DFD"/>
+</associations>
+</Column>
+<Column name="FACTURA_id_factura" id="AB3E3ADE-BAF2-40A4-4A06-E092B2B5D7B7">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<ownerDesignName>proc</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A1F1D915-9F90-79CC-368E-F4D75EF5FB6C" referredColumn="48171397-6D29-7922-57CA-9E2769BC3A5F"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="A9B7EE4F-6919-C2A0-E540-83AB83360B70" name="Relation_10_PK">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<ownerDesignName>proc</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8993C570-DEB3-91EF-2672-0598C6D73DF5"/>
+<colUsage columnID="AB3E3ADE-BAF2-40A4-4A06-E092B2B5D7B7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="034F4107-381A-9D66-94F7-D4A68D2FA024" name="Relation_10_IMPRESORA_FK">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>26A57AEB-4948-8CEB-2825-F01C79CD4B23</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8993C570-DEB3-91EF-2672-0598C6D73DF5"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6B8D4A6B-DC62-A916-0CF5-FEEE52F248D0" name="Relation_10_FACTURA_FK">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>26A57AEB-4948-8CEB-2825-F01C79CD4B23</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="AB3E3ADE-BAF2-40A4-4A06-E092B2B5D7B7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

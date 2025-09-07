@@ -1,0 +1,96 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="47EA1619-C289-22AC-B865-CFE7FFF8DEFE" name="DETALLE_FACTURA">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>FD9159DB-E9F8-BB86-D56E-58E3032025F6</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_detalle" id="F5ADC373-A968-25EB-F951-ECD56A8C5CBB">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>DD0F40A8-4F13-2E2C-5856-CDC82AD87BE6</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="hojas_impresas" id="CBCAFE51-31A8-4F7B-69D8-CB6E1E66FA82">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>8A08AE74-5B96-B56E-B378-F8BA44C62EBC</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="costo_total" id="06F0F29C-5D76-2F28-A983-13FD4A5B995D">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>07BB43E2-9C6E-BB65-6BBE-C6ACCCA1AF1A</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT020</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FACTURA_id_factura" id="78D3F5D7-1BFD-A666-5663-58AC31DC7F0B">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>E072525D-BA51-61D9-5D45-BF2925C524A3</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A88B482D-F1B1-BD87-3B90-15826CB20B6C" referredColumn="48171397-6D29-7922-57CA-9E2769BC3A5F"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="CBF65EEF-7DBC-397C-58E1-E6367A35D35A" name="DETALLE_FACTURA_PK">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>05456222-1400-804C-4EBD-F2FA0E722C58</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F5ADC373-A968-25EB-F951-ECD56A8C5CBB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F31E1531-02D4-CDD6-5898-4EDD09F207CF" name="DETALLE_FACTURA__IDX">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<ownerDesignName>proc</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>CFDA83D5-CB2A-C478-9478-B826BC6FB77E</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="78D3F5D7-1BFD-A666-5663-58AC31DC7F0B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="76080E8A-884B-0625-94AC-673E29E0AAC0" name="DETALLE_FACTURA_FACTURA_FK">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>CFDA83D5-CB2A-C478-9478-B826BC6FB77E</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="78D3F5D7-1BFD-A666-5663-58AC31DC7F0B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

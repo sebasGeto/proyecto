@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="5095E9AC-AEA8-7679-25D3-A554FAA76916" containerWithKeyObject="5A563F9E-14AC-FFD1-C2F9-62B73E5A769B" localFKIndex="2F4834C1-B05C-7309-7B39-00C369077BCB" name="TICKET_SOPORTE_IMPRESORA_FK">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>754E74D5-B444-5716-210D-9943443A086B</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<referredTableLongName>IMPRESORA</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>CE730E13-AF29-535A-3255-67024E191255</referredTableID>
+<keyObject>3807A2F1-72D2-E40A-F9C4-3057078E6A37</keyObject>
+<referredKeyID>3807A2F1-72D2-E40A-F9C4-3057078E6A37</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_impresora</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

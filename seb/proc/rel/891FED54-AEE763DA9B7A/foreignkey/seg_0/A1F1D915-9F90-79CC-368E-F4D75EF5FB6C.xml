@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="A1F1D915-9F90-79CC-368E-F4D75EF5FB6C" containerWithKeyObject="03081898-569A-3311-89E0-D9982A5ECA53" localFKIndex="6B8D4A6B-DC62-A916-0CF5-FEEE52F248D0" name="Relation_10_FACTURA_FK">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>26A57AEB-4948-8CEB-2825-F01C79CD4B23</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<referredTableLongName>FACTURA</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>496EF9F7-D636-4132-613C-F9EAA58A4E45</referredTableID>
+<keyObject>18C86269-4E41-07C0-BF6F-BD35B4E71B37</keyObject>
+<referredKeyID>18C86269-4E41-07C0-BF6F-BD35B4E71B37</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_factura</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

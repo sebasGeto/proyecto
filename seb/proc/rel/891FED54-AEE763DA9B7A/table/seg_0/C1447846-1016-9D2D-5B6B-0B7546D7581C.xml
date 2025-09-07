@@ -1,0 +1,73 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="C1447846-1016-9D2D-5B6B-0B7546D7581C" name="ADMINISTRADOR">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>C3B0CAD0-77F8-5AAF-D02B-8C5216D2623F</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_usuario" id="FDFBA868-5AB3-9BDE-A1BE-8355F3EDDB20">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>59AE57D1-3C59-2362-BAE8-4BB6ACA5F71D</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="217CC233-7344-9DE6-AECB-FE81086F436C" referredColumn="6C866937-66DF-E22E-6B83-E1F81DC73AD5"/>
+</associations>
+</Column>
+<Column name="id_administrador" id="ED139524-75BD-F336-EC3D-5FAB954F6976">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>7323B4E3-A5B2-5DE6-A0A4-1AF1FC5EDA4D</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="D2CE093B-CCB5-5479-F33B-D6319237DF71" name="ADMINISTRADOR_PK">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>DED888A9-0475-7153-4A8A-C20E18CB3370</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FDFBA868-5AB3-9BDE-A1BE-8355F3EDDB20"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="7335BA36-8B5E-6A1E-AE62-21490242B492" name="ADMINISTRADOR_PKv1">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>00DAE91B-507E-0EE0-74BD-DE4C98427596</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="ED139524-75BD-F336-EC3D-5FAB954F6976"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A4A8DD01-2EDE-6753-F943-53E04A4F616B" name="ADMINISTRADOR_USUARIO_FK">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>B34F57ED-59E7-A5CA-A8F8-8785FC06BA3E</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FDFBA868-5AB3-9BDE-A1BE-8355F3EDDB20"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

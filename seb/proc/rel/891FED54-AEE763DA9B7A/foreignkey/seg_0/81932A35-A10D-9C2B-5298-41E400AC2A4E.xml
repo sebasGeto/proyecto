@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="81932A35-A10D-9C2B-5298-41E400AC2A4E" containerWithKeyObject="FF1B52F8-4EE2-0783-3F01-91715CC8482C" localFKIndex="215EB75E-585F-61EE-BA2C-4C6404EC49D4" name="NOTIFICACION_USUARIO_FK">
+<createdBy>jsrom</createdBy>
+<createdTime>2025-09-07 16:50:39 UTC</createdTime>
+<generatorID>E6441C8C-DC02-0922-DD3A-FC9CD8AA9FE9</generatorID>
+<ownerDesignName>proc</ownerDesignName>
+<referredTableLongName>USUARIO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>991AA89E-1EA6-46A2-BDC1-25C9FC03A363</referredTableID>
+<keyObject>332DA01A-38E2-6A8E-6B2B-5A4C05BBFF59</keyObject>
+<referredKeyID>332DA01A-38E2-6A8E-6B2B-5A4C05BBFF59</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_usuario</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>
